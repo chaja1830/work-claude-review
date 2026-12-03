@@ -17,6 +17,8 @@ GitHub 기본 브랜치에 `.github/workflows/claude-review.yml`과 `scripts/cla
 
 응답에 **Fixture only**가 표시됩니다. Actions 수행 기록에는 이슈 댓글을 등록한 단계가 표시됩니다.
 
+[공개 데모 댓글 보기](https://github.com/chaja1830/work-claude-review/issues/1#issuecomment-7366252654)
+
 로컬에서 같은 예시와 테스트를 실행할 수 있습니다. Python 3.10 이상이 필요합니다.
 
 ```bash
